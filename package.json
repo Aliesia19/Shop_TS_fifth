@@ -1,0 +1,17 @@
+{
+  "name": "ts-generics-shop",
+  "version": "1.0.0",
+  "description": "Приклад інтернет-магазину з використанням generic типів в TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.5.0"
+  }
+}
